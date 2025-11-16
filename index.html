@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автономная система продаж для B2B | Роман Дога & Алексей Паньшин</title>
+    <meta name="description" content="Построим отдел продаж под ключ за 3-4 месяца. +147% к прибыли. 7 лет опыта в B2B. Эксперты Северсталь, X5, Мегаполис.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Отдел продаж под ключ за 3 месяца">
+    <meta property="og:description" content="Автономная система продаж для B2B компаний. Результаты от 7 лет опыта">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://yourdomain.ru/img/preview.jpg">
+    
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "B2B Sales Consulting",
+      "founders": [
+        {"@type": "Person", "name": "Роман Дога"},
+        {"@type": "Person", "name": "Алексей Паньшин"}
+      ],
+      "areaServed": "Россия",
+      "knowsAbout": ["B2B продажи", "Консалтинг продаж", "Автономные отделы продаж"]
+    }
+    </script>
+
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO -->
+<section id="hero" class="hero">
+  <div class="container">
+    <div class="row align-items-center min-vh-100">
+      <div class="col-lg-6" data-aos="fade-right">
+        <h1 class="display-4 fw-bold mb-4">Увеличим прибыль на <span class="text-danger">147%</span> за счёт автономной системы продаж</h1>
+        <p class="lead mb-4">Отдел продаж, который работает без вашего участия. 7 лет опыта в B2B: Северсталь, X5, ТК Мегаполис. Гарантия результата.</p>
+        <button class="btn btn-danger btn-lg px-5 py-3 me-3" data-bs-toggle="modal" data-bs-target="#consultModal">
+          <i class="fas fa-rocket me-2"></i>Получить консультацию
+        </button>
+        <a href="#calculator" class="btn btn-outline-light btn-lg px-5 py-3">Рассчитать ROI</a>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="text-center">
+          <img src="img/hero-illustration.png" alt="Автономные продажи" class="img-fluid">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <a href="#problems"><i class="fas fa-chevron-down fa-2x"></i></a>
+  </div>
+</section>
+
+<!-- ПРОБЛЕМЫ -->
+<section id="problems" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5" data-aos="fade-up">С какими проблемами к нам приходят</h2>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="zoom-in-up">
+        <div class="problem-card p-4 h-100">
+          <div class="problem-icon text-danger mb-3"><i class="fas fa-chart-line fa-3x"></i></div>
+          <h4>Продажи не растут</h4>
+          <p>Месяц за месяцем плоская выручка, хотя рынок растет</p>
+          <button class="btn btn-sm btn-link" onclick="showSolution(this)">Решение →</button>
+          <div class="solution-text d-none">Мы настроим холодный канал с 30+ лидами/месяц</div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="100">
+        <div class="problem-card p-4 h-100">
+          <div class="problem-icon text-danger mb-3"><i class="fas fa-search fa-3x"></i></div>
+          <h4>Нет входа в новую нишу</h4>
+          <p>Знаете, где клиенты, но не доходите до них</p>
+          <button class="btn btn-sm btn-link" onclick="showSolution(this)">Решение →</button>
+          <div class="solution-text d-none">Разработаем стратегию входа + найдем первых клиентов</div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="200">
+        <div class="problem-card p-4 h-100">
+          <div class="problem-icon text-danger mb-3"><i class="fas fa-clock fa-3x"></i></div>
+          <h4>Сделки затягиваются</h4>
+          <p>Контракты висят месяцами, не закрываются</p>
+          <button class="btn btn-sm btn-link" onclick="showSolution(this)">Решение →</button>
+          <div class="solution-text d-none">Внедрим воронку с контрольными точками и скриптами закрытия</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ЭКСПЕРТЫ -->
+<section id="experts" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5" data-aos="fade-up">Эксперты с 24-летним опытом</h2>
+    <div class="row g-5">
+      <div class="col-lg-6" data-aos="flip-left">
+        <div class="expert-card p-5">
+          <div class="row align-items-center">
+            <div class="col-4">
+              <img src="img/roman-doga.jpg" alt="Роман Дога" class="img-fluid rounded-circle border border-3 border-danger">
+            </div>
+            <div class="col-8">
+              <h3>Роман Дога</h3>
+              <p class="text-muted">7 лет в B2B продажах, 2 года консалтинга</p>
+              <p class="small">Ex-Северсталь, ТК Мегаполис, X5, SBS Consulting</p>
+            </div>
+          </div>
+          <div class="mt-4">
+            <h5>Кейсы:</h5>
+            <ul class="list-unstyled">
+              <li>✓ <strong>ТОП-1 B2B маркетплейс металла</strong>: холодные продажи с 0,5% до 12% GMV за 11 мес</li>
+              <li>✓ <strong>ТОП-2 производитель стали:</strong> KPI-система для 1000+ сотрудников</li>
+              <li>✓ <strong>ТОП-5 газового оборудования:</strong> аудит 3-х ниш, roadmap</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="flip-right">
+        <div class="expert-card p-5">
+          <div class="row align-items-center">
+            <div class="col-4">
+              <img src="img/alexey-panshin.jpg" alt="Алексей Паньшин" class="img-fluid rounded-circle border border-3 border-danger">
+            </div>
+            <div class="col-8">
+              <h3>Алексей Паньшин</h3>
+              <p class="text-muted">17 лет в B2B, CCO Экс-Форма, Ex CCO Северсталь Платформа</p>
+            </div>
+          </div>
+          <div class="mt-4">
+            <h5>Кейсы:</h5>
+            <ul class="list-unstyled">
+              <li>✓ 12 эффективных отделов продаж "под ключ"</li>
+              <li>✓ Запуск филиала DIY-ретейлера: 2 млрд ₽ выручка</li>
+              <li>✓ Коммерческая структура для 8 млрд ₽ дистрибуции</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ПРОДУКТЫ -->
+<section id="products" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5" data-aos="fade-up">Выберите решение под вашу задачу</h2>
+    <div class="row g-4">
+      
+      <!-- Продукт 1 -->
+      <div class="col-lg-4" data-aos="fade-up">
+        <div class="product-card p-4 h-100">
+          <div class="product-badge">Хит</div>
+          <h3>Отдел продаж под ключ</h3>
+          <div class="price-tag">от 1 500 000 ₽</div>
+          <div class="duration">3-4 месяца</div>
+          <ul class="feature-list">
+            <li><i class="fas fa-check text-success me-2"></i>Аудит 20+ процессов</li>
+            <li><i class="fas fa-check text-success me-2"></i>50+ готовых скриптов</li>
+            <li><i class="fas fa-check text-success me-2"></i>Воронка + KPI</li>
+            <li><i class="fas fa-check text-success me-2"></i>Подбор 5-10 менеджеров</li>
+            <li><i class="fas fa-check text-success me-2"></i>Система отчетности в Power BI</li>
+            <li><i class="fas fa-check text-success me-2"></i>Гарантия автономности</li>
+          </ul>
+          <button class="btn btn-danger w-100 mt-3" onclick="selectProduct('Отдел продаж под ключ')">Выбрать</button>
+        </div>
+      </div>
+
+      <!-- Продукт 2 -->
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="product-card p-4 h-100">
+          <div class="product-badge bg-success">Старт</div>
+          <h3>Аудит отдела продаж</h3>
+          <div class="price-tag">200 000 ₽</div>
+          <div class="duration">2 недели</div>
+          <ul class="feature-list">
+            <li><i class="fas fa-check text-success me-2"></i>Оценка 15 ключевых метрик</li>
+            <li><i class="fas fa-check text-success me-2"></i>10+ интервью с командой</li>
+            <li><i class="fas fa-check text-success me-2"></i>30-шаговый roadmap</li>
+            <li><i class="fas fa-check text-success me-2"></i>Чек-лист "Исправить за 90 дней"</li>
+            <li><i class="fas fa-check text-success me-2"></i>Презентация для совета директоров</li>
+            <li><i class="fas fa-check text-success me-2"></i>Гарантия: 3 точки роста >10%</li>
+          </ul>
+          <button class="btn btn-danger w-100 mt-3" onclick="selectProduct('Аудит отдела продаж')">Выбрать</button>
+        </div>
+      </div>
+
+      <!-- Продукт 3 -->
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="product-card p-4 h-100">
+          <div class="product-badge bg-info">Быстрый результат</div>
+          <h3>Поиск клиентов</h3>
+          <div class="price-tag">от 300 000 ₽/мес</div>
+          <div class="duration">1-3 месяца</div>
+          <ul class="feature-list">
+            <li><i class="fas fa-check text-success me-2"></i>Сегментация ICP</li>
+            <li><i class="fas fa-check text-success me-2"></i>Холодный аутрич (email/LinkedIn)</li>
+            <li><i class="fas fa-check text-success me-2"></i>30-50 квалифицированных лидов/мес</li>
+            <li><i class="fas fa-check text-success me-2"></i>Передача системы вашей команде</li>
+            <li><i class="fas fa-check text-success me-2"></i>Контроль качества лида</li>
+            <li><i class="fas fa-check text-success me-2"></i>Тренинг SDR-менеджеров</li>
+          </ul>
+          <button class="btn btn-danger w-100 mt-3" onclick="selectProduct('Поиск клиентов')">Выбрать</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ДЛЯ КОГО -->
+<section id="target" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5" data-aos="fade-up">Для кого это решение</h2>
+    <div class="row g-4">
+      <div class="col-md-3" data-aos="zoom-in">
+        <div class="target-card p-4 text-center">
+          <i class="fas fa-industry fa-3x text-danger mb-3"></i>
+          <h5>B2B-секторы</h5>
+          <p class="small">Производство, дистрибуция, retail, IT, металлургия</p>
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="target-card p-4 text-center">
+          <i class="fas fa-chart-bar fa-3x text-danger mb-3"></i>
+          <h5>Оборот</h5>
+          <p class="small">от 500 млн ₽ до 10 млрд ₽ в год</p>
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="target-card p-4 text-center">
+          <i class="fas fa-users fa-3x text-danger mb-3"></i>
+          <h5>Команда</h5>
+          <p class="small">5-50 менеджеров по продажам</p>
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="target-card p-4 text-center">
+          <i class="fas fa-user-tie fa-3x text-danger mb-3"></i>
+          <h5>Роль</h5>
+          <p class="small">CEO, директор по продажам, коммерческий директор</p>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5" data-aos="fade-up">
+      <button class="btn btn-outline-danger btn-lg px-5" onclick="startTest()">
+        <i class="fas fa-play-circle me-2"></i>Пройти тест на подходимость (2 мин)
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- БОЛИ -->
+<section id="pains" class="py-5 bg-danger text-white">
+  <div class="container">
+    <h2 class="text-center mb-5" data-aos="fade-up">Кому точно необходимо <span class="pain-badge">Проверьте себя</span></h2>
+    <div class="row g-4">
+      <div class="col-lg-4" data-aos="fade-right">
+        <div class="pain-checklist">
+          <label class="pain-item">
+            <input type="checkbox" onchange="checkPains()"> 
+            <span>Продажи стоят 3+ месяцев, хотя рынок растет</span>
+          </label>
+          <label class="pain-item">
+            <input type="checkbox" onchange="checkPains()"> 
+            <span>Каждая сделка требует личного участия CEO</span>
+          </label>
+          <label class="pain-item">
+            <input type="checkbox" onchange="checkPains()"> 
+            <span>Менеджеры работают без системы "как хотят"</span>
+          </label>
+        </div>
+      </div>
+      <div class="col-lg-4" data-aos="fade-up">
+        <div class="pain-checklist">
+          <label class="pain-item">
+            <input type="checkbox" onchange="checkPains()"> 
+            <span>Хотите в новую нишу/регион, боитесь рисков</span>
+          </label>
+          <label class="pain-item">
+            <input type="checkbox" onchange="checkPains()"> 
+            <span>Не знаете, откуда взять 10 клиентов завтра</span>
+          </label>
+          <label class="pain-item">
+            <input type="checkbox" onchange="checkPains()"> 
+            <span>2+ часа/день на контроль вместо стратегии</span>
+          </label>
+        </div>
+      </div>
+      <div class="col-lg-4" data-aos="fade-left">
+        <div id="pain-result" class="pain-result d-none">
+          <h4 class="alert alert-light">У вас <span id="pain-score">0</span>/6 проблем</h4>
+          <p class="mb-3">Это критический уровень. Нужен аудит в течение недели.</p>
+          <button class="btn btn-light w-100" data-bs-toggle="modal" data-bs-target="#consultModal">Срочная консультация</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- РЕЗУЛЬТАТЫ -->
+<section id="results" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5" data-aos="fade-up">Подтвержденные результаты</h2>
+    
+    <!-- Цифры -->
+    <div class="row g-4 mb-5">
+      <div class="col-md-3" data-aos="zoom-in">
+        <div class="stat-card text-center p-4">
+          <div class="stat-number">+11,5%</div>
+          <div class="stat-label">к GMV за 11 месяцев</div>
+          <small class="text-muted">ТОП-1 B2B маркетплейс металла</small>
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="stat-card text-center p-4">
+          <div class="stat-number">+18%</div>
+          <div class="stat-label">выручки в 5 регионах</div>
+          <small class="text-muted">6 месяцев работы</small>
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="stat-card text-center p-4">
+          <div class="stat-number">1000+</div>
+          <div class="stat-label">сотрудников в KPI</div>
+          <small class="text-muted">Единая система</small>
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="stat-card text-center p-4">
+          <div class="stat-number">12</div>
+          <div class="stat-label">отделов продаж</div>
+          <small class="text-muted">Построено с нуля</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Кейсы карусель -->
+    <div class="row" data-aos="fade-up">
+      <div class="col-12">
+        <div id="caseCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="case-card p-5">
+                <div class="row align-items-center">
+                  <div class="col-lg-3 text-center">
+                    <img src="img/logo-steel.png" alt="ТОП-1 маркетплейс металла" class="img-fluid mb-3">
+                  </div>
+                  <div class="col-lg-9">
+                    <h4>ТОП-1 B2B маркетплейс по продаже металла</h4>
+                    <p class="lead">Задача: построить холодные продажи с нуля</p>
+                    <div class="row g-3 mt-3">
+                      <div class="col-md-4"><strong>Результат:</strong><br>0,5% → 12% GMV</div>
+                      <div class="col-md-4"><strong>Срок:</strong><br>11 месяцев</div>
+                      <div class="col-md-4"><strong>ROI:</strong><br>850%</div>
+                    </div>
+                    <button class="btn btn-sm btn-outline-primary mt-3" onclick="downloadCase('steel')">Скачать кейс PDF</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="case-card p-5">
+                <div class="row align-items-center">
+                  <div class="col-lg-3 text-center">
+                    <img src="img/logo-gas.png" alt="ТОП-5 газового оборудования" class="img-fluid mb-3">
+                  </div>
+                  <div class="col-lg-9">
+                    <h4>ТОП-5 производитель газового оборудования</h4>
+                    <p class="lead">Задача: аудит лидогенерации в 3 новых нишах</p>
+                    <div class="row g-3 mt-3">
+                      <div class="col-md-4"><strong>Результат:</strong><br>3 готовых ниши</div>
+                      <div class="col-md-4"><strong>Срок:</strong><br>2 недели</div>
+                      <div class="col-md-4"><strong>Экономия:</strong><br>8 мес. на тесты</div>
+                    </div>
+                    <button class="btn btn-sm btn-outline-primary mt-3" onclick="downloadCase('gas')">Скачать кейс PDF</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#caseCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#caseCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ЦЕНЫ -->
+<section id="prices" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5" data-aos="fade-up">Прозрачные цены и гарантии</h2>
+    
+    <!-- Уровни -->
+    <div class="row g-4 mb-5">
+      <div class="col-lg-4" data-aos="fade-up">
+        <div class="price-card p-4 h-100">
+          <h4>Аудит (старт)</h4>
+          <div class="price">200 000 ₽</div>
+          <div class="price-note">2 недели</div>
+          <ul class="list-unstyled mt-4">
+            <li><i class="fas fa-check text-success me-2"></i>Гарантия 3 точек роста</li>
+            <li><i class="fas fa-check text-success me-2"></i>Скидка -25% до 25 декабря</li>
+            <li><i class="fas fa-check text-success me-2"></i>Возврат 50%, если не найдем</li>
+          </ul>
+          <button class="btn btn-outline-danger w-100 mt-3" onclick="selectProduct('Аудит')">Заказать аудит</button>
+        </div>
+      </div>
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="price-card featured p-4 h-100">
+          <div class="featured-badge">Рекомендуем</div>
+          <h4>Отдел под ключ</h4>
+          <div class="price">от 1 500 000 ₽</div>
+          <div class="price-note">3-4 месяца</div>
+          <ul class="list-unstyled mt-4">
+            <li><i class="fas fa-check text-success me-2"></i>Рассрочка на 3 платежа</li>
+            <li><i class="fas fa-check text-success me-2"></i>Аудит в подарок</li>
+            <li><i class="fas fa-check text-success me-2"></i>Гарантия автономности 6 мес</li>
+          </ul>
+          <button class="btn btn-danger w-100 mt-3" onclick="selectProduct('Отдел под ключ')">Собрать отдел</button>
+        </div>
+      </div>
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="price-card p-4 h-100">
+          <h4>Поиск клиентов</h4>
+          <div class="price">от 300 000 ₽/мес</div>
+          <div class="price-note">1-3 месяца</div>
+          <ul class="list-unstyled mt-4">
+            <li><i class="fas fa-check text-success me-2"></i>Первый месяц -20%</li>
+            <li><i class="fas fa-check text-success me-2"></i>30-50 лидов гарантия</li>
+            <li><i class="fas fa-check text-success me-2"></i>Оплата за результат</li>
+          </ul>
+          <button class="btn btn-outline-danger w-100 mt-3" onclick="selectProduct('Поиск клиентов')">Найти клиентов</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Калькулятор ROI -->
+    <div id="calculator" class="calculator-card p-5" data-aos="fade-up">
+      <h3 class="text-center mb-4">💰 Калькулятор ROI: сколько вы заработаете</h3>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <label>Ваш текущий оборот (млн ₽/год)</label>
+          <input type="number" id="currentRevenue" class="form-control" value="1000" oninput="calculateROI()">
+        </div>
+        <div class="col-md-4">
+          <label>Текущая маржинальность (%)</label>
+          <input type="number" id="margin" class="form-control" value="20" oninput="calculateROI()">
+        </div>
+        <div class="col-md-4">
+          <label>Рост продаж с нами (%)</label>
+          <input type="number" id="growth" class="form-control" value="15" oninput="calculateROI()">
+        </div>
+      </div>
+      <div class="row mt-4 text-center">
+        <div class="col-md-3">
+          <div class="result-box">
+            <div class="result-number" id="additionalProfit">+30 млн ₽</div>
+            <div class="result-label">Доп. прибыль/год</div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="result-box">
+            <div class="result-number" id="investment">1,5 млн ₽</div>
+            <div class="result-label">Инвестиция</div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="result-box">
+            <div class="result-number" id="roi">2000%</div>
+            <div class="result-label">ROI</div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="result-box">
+            <div class="result-number" id="payback">0,5</div>
+            <div class="result-label">Окупаемость (мес)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5" data-aos="fade-up">Частые вопросы</h2>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="accordion" id="faqAccordion" data-aos="fade-up">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                Как быстро увижу первый результат?
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">На 3-й неделе после старта — первые лиды. На 6-й неделе — первые сделки. Полная автономность отдела — через 3-4 месяца.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                А если у нас сложный B2B-продукт?
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Работали с металлургией (сделки до 50 млн ₽) и газовым оборудованием (цикл 6-12 мес). Сложность — не помеха, а задача.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                Какие гарантии результата?
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">По аудиту: если не найдем 3 точки роста >10%, вернем 50% оплаты. По отделу: 6 месяцев бесплатной поддержки.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- СРОЧНОСТЬ -->
+<section id="urgency" class="py-5 bg-dark text-white">
+  <div class="container text-center">
+    <h2 class="mb-4" data-aos="fade-up">🎄 Новогодняя скидка -25% на аудит</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="countdown p-4" data-aos="zoom-in">
+          <div id="countdown-timer" class="display-5 fw-bold text-danger"></div>
+          <p class="mt-3">до конца акции. Осталось 3 места в декабре.</p>
+          <button class="btn btn-danger btn-lg px-5 py-3 mt-3" data-bs-toggle="modal" data-bs-target="#consultModal">
+            Успеть до повышения цен
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6" data-aos="fade-right">
+        <h2>Напишите мне напрямую</h2>
+        <p class="lead">Алексей Паньшин, CCO</p>
+        <p>Отвечу в течение 2 часов в рабочее время (Пн-Пт, 9:00-19:00 МСК)</p>
+        <div class="contact-links mt-4">
+          <a href="mailto:apanshin1404@gmail.com" class="btn btn-outline-dark me-2 mb-2">
+            <i class="fas fa-envelope me-2"></i>apanshin1404@gmail.com
+          </a>
+          <a href="https://wa.me/79651020304" class="btn btn-success me-2 mb-2">
+            <i class="fab fa-whatsapp me-2"></i>WhatsApp
+          </a>
+          <a href="https://t.me/apanshin" class="btn btn-info me-2 mb-2 text-white">
+            <i class="fab fa-telegram me-2"></i>Telegram
+          </a>
+        </div>
+        <div class="mt-4">
+          <button class="btn btn-danger btn-lg px-5" data-bs-toggle="modal" data-bs-target="#consultModal">
+            <i class="fas fa-calendar me-2"></i>Забронировать звонок
+          </button>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <!-- Форма захвата -->
+        <div class="form-capture p-5 bg-white rounded shadow">
+          <h4>Заявка на консультацию</h4>
+          <form id="mainForm" action="send.php" method="POST">
+            <div class="mb-3">
+              <input type="text" name="name" class="form-control" placeholder="Ваше имя *" required>
+            </div>
+            <div class="mb-3">
+              <input type="tel" name="phone" class="form-control" placeholder="Телефон *" required pattern="\+7[0-9]{10}">
+            </div>
+            <div class="mb-3">
+              <input type="email" name="email" class="form-control" placeholder="Email *" required>
+            </div>
+            <div class="mb-3">
+              <select name="role" class="form-select" required>
+                <option value="">Ваша должность *</option>
+                <option>CEO</option>
+                <option>Директор по продажам</option>
+                <option>Коммерческий директор</option>
+                <option>Владелец бизнеса</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <select name="revenue" class="form-select" required>
+                <option value="">Оборот компании *</option>
+                <option value="500m-2b">500 млн - 2 млрд ₽</option>
+                <option value="2b-5b">2 - 5 млрд ₽</option>
+                <option value="5b-10b">5 - 10 млрд ₽</option>
+                <option value="10b+">Более 10 млрд ₽</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <textarea name="problem" class="form-control" rows="3" placeholder="Опишите вашу проблему (необязательно)"></textarea>
+            </div>
+            <div class="mb-3">
+              <input type="text" name="company" class="form-control" placeholder="Название компании">
+            </div>
+            <div class="mb-3 form-check">
+              <input type="checkbox" class="form-check-input" id="agree" required>
+              <label class="form-check-label small" for="agree">Согласен на обработку персональных данных и <a href="#">политику конфиденциальности</a></label>
+            </div>
+            <!-- Hidden fields for UTM -->
+            <input type="hidden" name="utm_source" id="utm_source">
+            <input type="hidden" name="utm_medium" id="utm_medium">
+            <input type="hidden" name="utm_campaign" id="utm_campaign">
+            <input type="hidden" name="selected_product" id="selected_product">
+            
+            <button type="submit" class="btn btn-danger w-100 py-3">
+              <i class="fas fa-paper-plane me-2"></i>Отправить заявку → Ответ в 2 часа
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4 bg-dark text-white">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <p class="mb-0">&copy; 2024 B2B Sales Consulting. Все права защищены.</p>
+      </div>
+      <div class="col-md-6 text-end">
+        <p class="mb-0"><a href="#" class="text-white">Политика конфиденциальности</a> | <a href="#" class="text-white">Договор-оферта</a></p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- МОДАЛЬНОЕ ОКНО -->
+<div class="modal fade" id="consultModal" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header bg-danger text-white">
+        <h5 class="modal-title">Заявка на консультацию</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form id="modalForm" action="send.php" method="POST">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <input type="text" name="name" class="form-control" placeholder="Имя *" required>
+            </div>
+            <div class="col-md-6">
+              <input type="tel" name="phone" class="form-control" placeholder="Телефон *" required>
+            </div>
+            <div class="col-md-6">
+              <input type="email" name="email" class="form-control" placeholder="Email *" required>
+            </div>
+            <div class="col-md-6">
+              <select name="role" class="form-select" required>
+                <option value="">Должность *</option>
+                <option>CEO</option>
+                <option>Директор по продажам</option>
+                <option>Коммерческий директор</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <textarea name="problem" class="form-control" rows="3" placeholder="Опишите проблему"></textarea>
+            </div>
+          </div>
+          <input type="hidden" name="utm_source" id="modal_utm_source">
+          <input type="hidden" name="selected_product" id="modal_selected_product">
+          <button type="submit" class="btn btn-danger w-100 mt-4 py-3">Отправить заявку</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ЧЕК-ЛИСТ МОДАЛЬ -->
+<div class="modal fade" id="checklistModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title">📥 Скачать чек-лист</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form id="checklistForm" action="send.php" method="POST">
+          <input type="email" name="email" class="form-control" placeholder="Ваш Email *" required>
+          <input type="hidden" name="lead_type" value="checklist">
+          <button type="submit" class="btn btn-success w-100 mt-3">Скачать чек-лист "10 ошибок B2B"</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://www.google.com/recaptcha/api.js?render=6LeIxAcZAAAAAJcZVRqyHh87NZ45678xyz"></script>
+<script src="script.js"></script>
+</body>
+</html>
